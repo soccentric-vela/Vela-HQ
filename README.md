@@ -57,3 +57,12 @@ claiming the whole fleet workflow is complete.
 
 Run gateway tests from `agent-gateway/`; use `PLAN.md` and `ARCHITECTURE.md` to
 reconcile planned workflows with the API implementation.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
